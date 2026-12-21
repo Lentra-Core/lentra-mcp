@@ -24,7 +24,7 @@ This repository documents the hosted server. It does not contain the server's so
 - A Lentra account. Sign up at [lentra.pl](https://lentra.pl), where you can start a free trial.
 - An MCP client that supports remote servers with OAuth: GitHub Copilot in VS Code, Claude, ChatGPT, Cursor, Claude Code, Codex and others.
 
-The server works in the single workspace your Lentra account belongs to, with that account's permissions.
+The server works in the workspaces of your Lentra account, with that account's permissions; an account in several workspaces names the one to work in.
 
 ## Setup
 
