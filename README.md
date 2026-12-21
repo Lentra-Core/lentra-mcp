@@ -4,9 +4,9 @@
 
 # Lentra MCP server
 
-Polish public procurement for construction companies, inside your AI assistant.
+Polish public procurement for construction companies and medical suppliers, inside your AI assistant.
 
-[Lentra](https://lentra.pl) monitors and analyses public tenders for construction works in Poland (BZP, TED and Baza Konkurencyjności). The Lentra MCP server gives an AI assistant the same data your team sees in the Lentra app. The assistant can search open tenders by your company's search profiles, read each lot's facts, deadlines and analysis of the tender documentation, follow buyer Q&A and changes, open the original files, and manage your team's work on a tender.
+[Lentra](https://lentra.pl) monitors and analyses public tenders in Poland for construction companies and medical suppliers (BZP, TED and Baza Konkurencyjności; for construction also selected BIP bulletins and Gov.pl). The Lentra MCP server gives an AI assistant the same data your team sees in the Lentra app. The assistant can search open tenders by your company's search profiles, read each lot's facts, deadlines and analysis of the tender documentation, follow buyer Q&A and changes, open the original files, and manage your team's work on a tender.
 
 This repository documents the hosted server. It does not contain the server's source code.
 
