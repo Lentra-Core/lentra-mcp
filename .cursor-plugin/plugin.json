@@ -1,0 +1,24 @@
+{
+  "name": "lentra",
+  "version": "1.0.0",
+  "description": "Polish public procurement for construction companies and medical suppliers, inside your AI assistant. Search open tenders from BZP, TED and Baza Konkurencyjności, and for construction also from selected BIP bulletins and Gov.pl, by your company's search profiles, read each lot's deadlines, requirements and AI analysis of the tender documentation (SWZ/OPZ), follow buyer Q&A and changes, read the tender files and get links to the originals, and manage your team's pipeline: statuses, assignees, deadlines, analysis and monitoring orders. OAuth sign-in with your Lentra account. Results are in Polish.",
+  "author": {
+    "name": "Lentra"
+  },
+  "homepage": "https://lentra.pl/asystent-ai-przetargi",
+  "repository": "https://github.com/Lentra-Core/lentra-mcp",
+  "keywords": [
+    "public procurement",
+    "tenders",
+    "construction",
+    "medical supplies",
+    "Poland",
+    "BZP",
+    "TED",
+    "Baza Konkurencyjności",
+    "BIP",
+    "przetargi",
+    "SWZ"
+  ],
+  "logo": "assets/logo.png"
+}
